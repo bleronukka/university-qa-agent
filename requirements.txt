@@ -1,0 +1,8 @@
+# Runtime + dev dependencies (pinned to what this project was built and tested against).
+# Install with:  pip install -r requirements.txt
+langgraph==1.2.5
+anthropic==0.109.2
+python-dotenv==1.2.2
+
+# Dev / test
+pytest==9.1.0
